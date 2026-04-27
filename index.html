@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayumu's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <header class="header">
+        <nav class="nav">
+            <a href="#about" class="logo">Ayumu.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#ai-view">AI Vision</a></li>
+                <li><a href="#challenge">Challenge</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero & About Section -->
+        <section id="about" class="section hero animate-on-scroll">
+            <div class="glass-card profile-card">
+                <div class="profile-image-container">
+                    <img src="assets/profile_avatar.png" alt="Ayumu Avatar" class="profile-avatar">
+                </div>
+                <div class="profile-info">
+                    <h1 class="greeting">Hello, I'm <span class="highlight">Ayumu</span></h1>
+                    <p class="role">Web Technology & AI Enthusiast</p>
+                    
+                    <div class="tags-container">
+                        <div class="tag-group">
+                            <span class="tag-label">得意なこと</span>
+                            <span class="tag">スポーツ 🏃‍♂️</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-label">興味があること</span>
+                            <span class="tag">AI 🤖</span>
+                            <span class="tag">Web技術 🌐</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI View Section -->
+        <section id="ai-view" class="section ai-section animate-on-scroll">
+            <div class="glass-card content-card">
+                <h2 class="section-title">My Vision on AI</h2>
+                
+                <div class="content-block">
+                    <h3 class="block-title">私にとってAIとは</h3>
+                    <p class="block-text">
+                        危険性もあるが、使い方を間違えなければ非常に強力なパートナーとなる存在です。
+                    </p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="block-title">今後AIとどう向き合いたいか</h3>
+                    <p class="block-text">
+                        積極的に自分自身の生活に取り入れつつ、依存しすぎないように向き合いたいです。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Challenge Section -->
+        <section id="challenge" class="section challenge-section animate-on-scroll">
+            <div class="glass-card content-card highlight-card">
+                <h2 class="section-title">Challenges in This Class</h2>
+                <div class="content-block">
+                    <p class="block-text large-text">
+                        AIを使った実用的なアプリケーションの作成に挑戦したいと考えております。<br>
+                        バイブコーディングによって作れる簡単なアプリをさらに拡張できるように努めたいと考えております。
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Ayumu. Built with AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
